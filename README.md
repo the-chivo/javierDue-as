@@ -25,8 +25,25 @@ promocion ---> comunicacion
 ## Canales comunicacion
 
 ### Publicidad
-Definicion: Presentacion de un mensaje de una determinada manera
-- medios masivos:
+#### Definicion: Presentacion de un mensaje de una determinada manera
+- medios masivos
 - controlada
 - pagado por la empresa
 - impersonal
+- Subpolitica de marketing
+#### Ventajas:
+- Mensaje perfectamente definido
+- Coste por impacto
+- Alto alcance
+#### Inconvenientes:
+
+- Alto coste
+- Irreversibilidad dificil
+- Control dificil de la efectividad
+
+### Promocion:
+Para estimular las las ventas.
+3x2, + cantidad, black friday, sorteos, muestras gratuitas.
+- Baja el stock sobrante
+- suben ingresos por ventas
+- 
